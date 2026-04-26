@@ -1,0 +1,10 @@
+.env
+vectorstore/
+pdfs/
+__pycache__/
+*.pyc
+eval_results.json
+make_doc.js
+unpacked/
+*.pdf.txt
+*.env*
